@@ -1,0 +1,6 @@
+{
+  "name": "星递物流 (XingExpress)",
+  "description": "星递物流（XingExpress）企业级智慧物流平台，支持包裹寄送、实时物流追踪、智能分拣、电子面单、网点管理、仓储配送与企业物流解决方案。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
